@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=development
+      - LOG_LEVEL=DEBUG
+      - STORAGE_PROVIDER=local
+      - BACKEND_CORS_ORIGINS=["*"]
+    volumes:
+      - ./app:/app/app
+      - ../tmp:/tmp
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload

@@ -1,0 +1,72 @@
+[
+  {
+    "image": "IMG_20260625_134505877.jpg",
+    "scene_id": "f3ee32d7-0705-49f2-b51e-2de9cb9eba00",
+    "total_time": 25.493053436279297,
+    "benchmarks": {
+      "upload_time_ms": null,
+      "validation_time_ms": 452.8976000001421,
+      "metadata_time_ms": 304.4226999991224,
+      "preprocessing_time_ms": 595.9234000001743,
+      "cache_lookup_time_ms": null,
+      "total_processing_time_ms": null,
+      "memory_usage_mb": null,
+      "cpu_usage_percent": null,
+      "ai_metrics": {
+        "yolo": {
+          "load_time": 0.13323020935058594,
+          "warmup_time": 0.5345470905303955,
+          "last_inference_time": 1.0628907680511475
+        },
+        "segformer": {
+          "load_time": 3.153198003768921,
+          "warmup_time": 0.43761777877807617,
+          "last_inference_time": 1.2321643829345703
+        },
+        "clip": {
+          "load_time": 7.063254356384277,
+          "warmup_time": 1.0589795112609863,
+          "last_inference_time": 0.3295280933380127
+        },
+        "pipeline_total_time": 25.488908529281616
+      }
+    },
+    "instances_count": 4,
+    "walkable_ratio": 0.8047989440055715
+  },
+  {
+    "image": "IMG_20260625_161100930.jpg",
+    "scene_id": "9803152d-af91-4d99-821f-001506e9dd1a",
+    "total_time": 8.828470945358276,
+    "benchmarks": {
+      "upload_time_ms": null,
+      "validation_time_ms": 348.21740000006685,
+      "metadata_time_ms": 264.7579999993468,
+      "preprocessing_time_ms": 628.1111000007513,
+      "cache_lookup_time_ms": null,
+      "total_processing_time_ms": null,
+      "memory_usage_mb": null,
+      "cpu_usage_percent": null,
+      "ai_metrics": {
+        "yolo": {
+          "load_time": 0.13323020935058594,
+          "warmup_time": 0.5345470905303955,
+          "last_inference_time": 1.0759072303771973
+        },
+        "segformer": {
+          "load_time": 3.153198003768921,
+          "warmup_time": 0.43761777877807617,
+          "last_inference_time": 1.2732677459716797
+        },
+        "clip": {
+          "load_time": 7.063254356384277,
+          "warmup_time": 1.0589795112609863,
+          "last_inference_time": 0.5283999443054199
+        },
+        "pipeline_total_time": 8.80709433555603
+      }
+    },
+    "instances_count": 5,
+    "walkable_ratio": 1.0
+  }
+]

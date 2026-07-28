@@ -1,0 +1,75 @@
+[
+  {
+    "image": "IMG_20260625_134505877.jpg",
+    "depth": {
+      "mean": 0.6226823925971985,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "plane": {
+      "normal": [
+        -0.0336527503351463,
+        -0.33189867704252957,
+        -0.942714570043499
+      ],
+      "confidence": 0.85
+    },
+    "camera": {
+      "pitch": -70.60451668076512,
+      "roll": -5.789698583057764
+    },
+    "vanishing_points": {
+      "vp1": null,
+      "confidence": 0.1
+    },
+    "homography": {
+      "has_matrix": true,
+      "confidence": 0.8
+    },
+    "polygon": {
+      "vertices": 4,
+      "safe_area": 2827930.5
+    },
+    "metadata": {
+      "generation_time_ms": 843.083381652832
+    }
+  },
+  {
+    "image": "IMG_20260625_161100930.jpg",
+    "depth": {
+      "mean": 0.7368266582489014,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "plane": {
+      "normal": [
+        0.08080882955708493,
+        -0.3541371172129439,
+        -0.9316956773956397
+      ],
+      "confidence": 0.85
+    },
+    "camera": {
+      "pitch": -69.18822454972616,
+      "roll": 12.853966289308005
+    },
+    "vanishing_points": {
+      "vp1": {
+        "x": 2960.3974609375,
+        "y": 1273.16796875
+      },
+      "confidence": 0.5
+    },
+    "homography": {
+      "has_matrix": true,
+      "confidence": 0.8
+    },
+    "polygon": {
+      "vertices": 4,
+      "safe_area": 2827930.5
+    },
+    "metadata": {
+      "generation_time_ms": 805.5088520050049
+    }
+  }
+]

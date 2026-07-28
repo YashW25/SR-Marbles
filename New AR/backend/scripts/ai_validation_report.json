@@ -1,0 +1,190 @@
+[
+  {
+    "image": "IMG_20260625_134505877.jpg",
+    "profile": "development",
+    "scene_id": "702d5fd3-b61f-4b2e-803c-75cbeb91f7da",
+    "total_time": 19.1660578250885,
+    "benchmarks": {
+      "upload_time_ms": null,
+      "validation_time_ms": 364.3028999995295,
+      "metadata_time_ms": 301.9414999998844,
+      "preprocessing_time_ms": 570.7593000006455,
+      "cache_lookup_time_ms": null,
+      "total_processing_time_ms": null,
+      "memory_usage_mb": null,
+      "cpu_usage_percent": null,
+      "ai_metrics": {
+        "yolo": {
+          "load_time": 0.15073823928833008,
+          "warmup_time": 0.5454239845275879,
+          "last_inference_time": 1.0911102294921875
+        },
+        "segformer": {
+          "load_time": 2.357673406600952,
+          "warmup_time": 0.398975133895874,
+          "last_inference_time": 1.1514575481414795
+        },
+        "clip": {
+          "load_time": 4.401435852050781,
+          "warmup_time": 0.43747830390930176,
+          "last_inference_time": 0.3363957405090332
+        },
+        "pipeline_total_time": 19.162572860717773
+      }
+    },
+    "metrics": {
+      "instances_count": 5,
+      "walkable_ratio": 0.8308723705607721,
+      "confidence_avg": 0.6745194733142853,
+      "confidence_min": 0.23014220595359802,
+      "confidence_max": 0.905580461025238
+    },
+    "validation": {
+      "missing_intermediate_outputs": [],
+      "error_injection_handled": true,
+      "blur_threshold_used": 10.0,
+      "confidence_threshold_used": 0.2
+    }
+  },
+  {
+    "image": "IMG_20260625_134505877.jpg",
+    "profile": "production",
+    "scene_id": "f09cf6f1-922c-4270-9df8-6a5bc695f93c",
+    "total_time": 11.593236207962036,
+    "benchmarks": {
+      "upload_time_ms": null,
+      "validation_time_ms": 371.38950000007753,
+      "metadata_time_ms": 270.1614999987214,
+      "preprocessing_time_ms": 571.9101000013325,
+      "cache_lookup_time_ms": null,
+      "total_processing_time_ms": null,
+      "memory_usage_mb": null,
+      "cpu_usage_percent": null,
+      "ai_metrics": {
+        "yolo": {
+          "load_time": 0.15073823928833008,
+          "warmup_time": 0.5454239845275879,
+          "last_inference_time": 1.004944086074829
+        },
+        "segformer": {
+          "load_time": 2.357673406600952,
+          "warmup_time": 0.398975133895874,
+          "last_inference_time": 1.1431591510772705
+        },
+        "clip": {
+          "load_time": 4.401435852050781,
+          "warmup_time": 0.43747830390930176,
+          "last_inference_time": 0.30985212326049805
+        },
+        "pipeline_total_time": 11.590134620666504
+      }
+    },
+    "metrics": {
+      "instances_count": 5,
+      "walkable_ratio": 0.8308723705607721,
+      "confidence_avg": 0.6745194733142853,
+      "confidence_min": 0.23014220595359802,
+      "confidence_max": 0.905580461025238
+    },
+    "validation": {
+      "missing_intermediate_outputs": [],
+      "error_injection_handled": true,
+      "blur_threshold_used": 50.0,
+      "confidence_threshold_used": 0.5
+    }
+  },
+  {
+    "image": "IMG_20260625_161100930.jpg",
+    "profile": "development",
+    "scene_id": "ca7a3414-dfef-435d-b73b-d7a8fab20255",
+    "total_time": 11.293179273605347,
+    "benchmarks": {
+      "upload_time_ms": null,
+      "validation_time_ms": 337.1377000003122,
+      "metadata_time_ms": 262.3574000008375,
+      "preprocessing_time_ms": 537.0406999991246,
+      "cache_lookup_time_ms": null,
+      "total_processing_time_ms": null,
+      "memory_usage_mb": null,
+      "cpu_usage_percent": null,
+      "ai_metrics": {
+        "yolo": {
+          "load_time": 0.15073823928833008,
+          "warmup_time": 0.5454239845275879,
+          "last_inference_time": 0.8970556259155273
+        },
+        "segformer": {
+          "load_time": 2.357673406600952,
+          "warmup_time": 0.398975133895874,
+          "last_inference_time": 1.068068265914917
+        },
+        "clip": {
+          "load_time": 4.401435852050781,
+          "warmup_time": 0.43747830390930176,
+          "last_inference_time": 0.2989075183868408
+        },
+        "pipeline_total_time": 11.28998351097107
+      }
+    },
+    "metrics": {
+      "instances_count": 5,
+      "walkable_ratio": 1.0,
+      "confidence_avg": 0.7421862244606018,
+      "confidence_min": 0.6288080811500549,
+      "confidence_max": 0.8255405426025391
+    },
+    "validation": {
+      "missing_intermediate_outputs": [],
+      "error_injection_handled": true,
+      "blur_threshold_used": 10.0,
+      "confidence_threshold_used": 0.2
+    }
+  },
+  {
+    "image": "IMG_20260625_161100930.jpg",
+    "profile": "production",
+    "scene_id": "dfd18ec2-8eb4-4354-a585-9253b1d269bb",
+    "total_time": 10.701144456863403,
+    "benchmarks": {
+      "upload_time_ms": null,
+      "validation_time_ms": 341.7389000005642,
+      "metadata_time_ms": 260.72410000051605,
+      "preprocessing_time_ms": 562.7364000010857,
+      "cache_lookup_time_ms": null,
+      "total_processing_time_ms": null,
+      "memory_usage_mb": null,
+      "cpu_usage_percent": null,
+      "ai_metrics": {
+        "yolo": {
+          "load_time": 0.15073823928833008,
+          "warmup_time": 0.5454239845275879,
+          "last_inference_time": 0.9790685176849365
+        },
+        "segformer": {
+          "load_time": 2.357673406600952,
+          "warmup_time": 0.398975133895874,
+          "last_inference_time": 1.0638117790222168
+        },
+        "clip": {
+          "load_time": 4.401435852050781,
+          "warmup_time": 0.43747830390930176,
+          "last_inference_time": 0.2883617877960205
+        },
+        "pipeline_total_time": 10.698140859603882
+      }
+    },
+    "metrics": {
+      "instances_count": 5,
+      "walkable_ratio": 1.0,
+      "confidence_avg": 0.7421862244606018,
+      "confidence_min": 0.6288080811500549,
+      "confidence_max": 0.8255405426025391
+    },
+    "validation": {
+      "missing_intermediate_outputs": [],
+      "error_injection_handled": true,
+      "blur_threshold_used": 50.0,
+      "confidence_threshold_used": 0.5
+    }
+  }
+]

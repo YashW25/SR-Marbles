@@ -1,0 +1,178 @@
+{
+  "projectName": "SR Marbles & Tiles — AI Tile Visualization Platform",
+  "projectVersion": "2.0.0",
+  "lastUpdated": "2026-07-03T17:15:00+05:30",
+  "projectBrainVersion": "2.0.0",
+
+  "currentPhase": {
+    "id": "infinity",
+    "name": "Autonomous Refinement & Perfection Loop",
+    "status": "ACTIVE",
+    "completionPercent": 0
+  },
+
+  "phases": {
+    "phase0": { "name": "Project Brain", "status": "COMPLETE", "completionPercent": 100 },
+    "phase0_5": { "name": "Autonomous Dev Workflow", "status": "COMPLETE", "completionPercent": 100 },
+    "phase0_75": { "name": "AI Architecture Research", "status": "COMPLETE", "completionPercent": 100 },
+    "phase0_9": { "name": "Backend Blueprint", "status": "COMPLETE", "completionPercent": 100 },
+    "phase1": { "name": "2D Visualizer & Backend Core", "status": "COMPLETE", "completionPercent": 100 },
+    "phase2": { "name": "Scene Processing Framework", "status": "COMPLETE", "completionPercent": 100 },
+    "phase3": { "name": "AI Scene Understanding Engine", "status": "COMPLETE", "completionPercent": 100 },
+    "phase3_5": { "name": "AI Validation & Calibration", "status": "COMPLETE", "completionPercent": 100 },
+    "phase4": { "name": "Depth Estimation & Geometry Engine", "status": "COMPLETE", "completionPercent": 100 },
+    "phase5": { "name": "Texture Mapping & Rendering Engine", "status": "COMPLETE", "completionPercent": 100 },
+    "phase6": { "name": "Photorealistic Rendering Engine", "status": "COMPLETE", "completionPercent": 100 },
+    "phase7": { "name": "Real-Time Rendering & Scene Cache", "status": "COMPLETE", "completionPercent": 100 },
+    "phase8": { "name": "Performance Optimization & Production Backend", "status": "COMPLETE", "completionPercent": 100 },
+    "phase8_5": { "name": "Backend Certification & API Freeze", "status": "COMPLETE", "completionPercent": 100 },
+    "phase9": { "name": "Frontend Foundation & Application Framework", "status": "COMPLETE", "completionPercent": 100 },
+    "phase10": { "name": "Interactive Visualization Studio", "status": "COMPLETE", "completionPercent": 100 }
+  },
+
+  "completedModules": [
+    "Scene Processing Framework",
+    "AI Model Manager",
+    "Segmentation Module (SAM 2 + YOLO)",
+    "Object Detection Module",
+    "Instance Segmentation Module",
+    "Scene Classification Module",
+    "Depth Estimation Module (Depth Anything V2)",
+    "Geometry Engine (Perspective, Homography)",
+    "Texture Mapping Engine",
+    "Pattern Engine (Grid, Herringbone, Chevron, Running Bond)",
+    "Lighting Engine",
+    "Material Engine",
+    "Photorealistic Compositor",
+    "Dependency Graph Engine",
+    "Render Scheduler",
+    "Cache Manager",
+    "Export Engine (PNG, JPEG, PDF)",
+    "Project Manager",
+    "Batch Processing",
+    "Collaborative Sharing",
+    "Frontend App Shell",
+    "Zustand State Management",
+    "Typed API Client (Axios)",
+    "Dashboard",
+    "Upload Flow (Drag & Drop)",
+    "Projects Manager",
+    "Visualization Studio (Canvas, Tiles, Properties Panel)",
+    "Image Comparison Slider (Before/After)",
+    "Toolbar (Undo/Redo/Export/Share)"
+  ],
+
+  "pendingModules": [],
+
+  "partialModules": [],
+
+  "api": {
+    "version": "1.0 (FROZEN)",
+    "totalEndpoints": 16,
+    "activeEndpoints": [
+      "GET /api/v1/health",
+      "POST /api/v1/upload",
+      "GET /api/v1/scenes/{id}",
+      "POST /api/v1/scenes/{id}/analyze",
+      "POST /api/v1/scenes/{id}/geometry",
+      "POST /api/v1/scenes/{id}/render",
+      "POST /api/v1/scenes/{id}/composite",
+      "POST /api/v1/scenes/{id}/interactive/render",
+      "POST /api/v1/scenes/{id}/interactive/undo",
+      "POST /api/v1/scenes/{id}/interactive/redo",
+      "GET /api/v1/projects",
+      "POST /api/v1/projects/{id}/duplicate",
+      "DELETE /api/v1/projects/{id}",
+      "POST /api/v1/scenes/{id}/export",
+      "POST /api/v1/scenes/{id}/batch",
+      "POST /api/v1/share"
+    ],
+    "plannedEndpoints": []
+  },
+
+  "aiModels": {
+    "active": [
+      {
+        "name": "SAM 2 (ViT-B)",
+        "purpose": "Floor segmentation & instance masks",
+        "phase": 3
+      },
+      {
+        "name": "Depth Anything V2 (ViT-S)",
+        "purpose": "Monocular depth estimation",
+        "phase": 4
+      },
+      {
+        "name": "YOLOv11n-seg",
+        "purpose": "Object detection & instance segmentation",
+        "phase": 3
+      },
+      {
+        "name": "Guided Filter (OpenCV)",
+        "purpose": "Lighting & shadow extraction",
+        "phase": 6
+      }
+    ],
+    "planned": []
+  },
+
+  "dependencies": {
+    "backend": {
+      "pythonVersion": "3.14",
+      "fastapi": "latest",
+      "opencv": "latest",
+      "numpy": "latest",
+      "torch": "latest",
+      "ultralytics": "latest"
+    },
+    "frontend": {
+      "nextjs": "latest (App Router)",
+      "react": "19.x",
+      "typescript": "5.x",
+      "tailwindcss": "4.x",
+      "zustand": "5.x",
+      "axios": "latest",
+      "lucideReact": "latest",
+      "lodashDebounce": "latest",
+      "reactDropzone": "latest"
+    }
+  },
+
+  "deployment": {
+    "backend": "localhost:8000 (FastAPI / Uvicorn)",
+    "frontend": "localhost:3000 (Next.js Dev Server)",
+    "productionUrl": "https://www.srmarbles.in"
+  },
+
+  "security": {
+    "authentication": "none (planned)",
+    "rateLimit": false,
+    "inputValidation": true,
+    "pathTraversalProtection": true,
+    "corsConfigured": true
+  },
+
+  "testing": {
+    "unitTests": true,
+    "integrationTests": true,
+    "e2eTests": false,
+    "renderingValidation": true,
+    "aiValidation": true,
+    "geometryValidation": true
+  },
+
+  "openIssues": {
+    "technicalDebt": [
+      "DEBT-001: Authentication not implemented",
+      "DEBT-002: E2E tests not automated",
+      "DEBT-003: WebSocket/SSE progress not implemented (polling fallback exists)",
+      "DEBT-004: No rate limiting on API routes"
+    ],
+    "criticalRisks": []
+  },
+
+  "decisions": {
+    "totalDecisions": 23,
+    "lastDecisionId": "ADR-023"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "image": "IMG_20260625_134505877.jpg",
+    "composite_config": {
+      "material_profile": "glossy_ceramic",
+      "ambient_occlusion_strength": 1.0,
+      "color_match_strength": 0.8,
+      "shadow_intensity": 1.0,
+      "reflection_intensity": 1.2
+    },
+    "metadata": {
+      "generation_time_ms": 3048.3109951019287,
+      "lighting_extracted": true,
+      "shadows_extracted": true,
+      "reflections_extracted": true
+    },
+    "paths": {
+      "final": "file://../tmp/storage\\scene_cache\\f47b0e3f-e77a-489f-8fc2-cea4efd38774\\render\\photorealistic_render.png",
+      "lighting": "file://../tmp/storage\\scene_cache\\f47b0e3f-e77a-489f-8fc2-cea4efd38774\\analysis\\lighting\\lighting_map.png",
+      "shadow": "file://../tmp/storage\\scene_cache\\f47b0e3f-e77a-489f-8fc2-cea4efd38774\\analysis\\lighting\\shadow_map.png",
+      "reflection": "file://../tmp/storage\\scene_cache\\f47b0e3f-e77a-489f-8fc2-cea4efd38774\\analysis\\lighting\\reflection_map.png"
+    }
+  },
+  {
+    "image": "IMG_20260625_161100930.jpg",
+    "composite_config": {
+      "material_profile": "glossy_ceramic",
+      "ambient_occlusion_strength": 1.0,
+      "color_match_strength": 0.8,
+      "shadow_intensity": 1.0,
+      "reflection_intensity": 1.2
+    },
+    "metadata": {
+      "generation_time_ms": 2275.024890899658,
+      "lighting_extracted": true,
+      "shadows_extracted": true,
+      "reflections_extracted": true
+    },
+    "paths": {
+      "final": "file://../tmp/storage\\scene_cache\\ff19213d-cffc-41a5-bad9-6161872d012e\\render\\photorealistic_render.png",
+      "lighting": "file://../tmp/storage\\scene_cache\\ff19213d-cffc-41a5-bad9-6161872d012e\\analysis\\lighting\\lighting_map.png",
+      "shadow": "file://../tmp/storage\\scene_cache\\ff19213d-cffc-41a5-bad9-6161872d012e\\analysis\\lighting\\shadow_map.png",
+      "reflection": "file://../tmp/storage\\scene_cache\\ff19213d-cffc-41a5-bad9-6161872d012e\\analysis\\lighting\\reflection_map.png"
+    }
+  }
+]

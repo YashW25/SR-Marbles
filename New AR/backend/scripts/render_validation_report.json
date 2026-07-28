@@ -1,0 +1,60 @@
+[
+  {
+    "image": "IMG_20260625_134505877.jpg",
+    "config": {
+      "tile_image_path": null,
+      "tile_width_mm": 600.0,
+      "tile_height_mm": 600.0,
+      "pattern_type": "running_bond",
+      "grout_width_mm": 5.0,
+      "grout_color": [
+        50,
+        50,
+        50
+      ],
+      "rotation_deg": 0.0,
+      "offset_x": 0.0,
+      "offset_y": 0.0
+    },
+    "metadata": {
+      "generation_time_ms": 543.7672138214111,
+      "bev_resolution": [
+        4096,
+        3072
+      ],
+      "warped_resolution": [
+        2048,
+        1536
+      ]
+    }
+  },
+  {
+    "image": "IMG_20260625_161100930.jpg",
+    "config": {
+      "tile_image_path": null,
+      "tile_width_mm": 600.0,
+      "tile_height_mm": 600.0,
+      "pattern_type": "running_bond",
+      "grout_width_mm": 5.0,
+      "grout_color": [
+        50,
+        50,
+        50
+      ],
+      "rotation_deg": 0.0,
+      "offset_x": 0.0,
+      "offset_y": 0.0
+    },
+    "metadata": {
+      "generation_time_ms": 522.4885940551758,
+      "bev_resolution": [
+        4096,
+        3072
+      ],
+      "warped_resolution": [
+        2048,
+        1536
+      ]
+    }
+  }
+]

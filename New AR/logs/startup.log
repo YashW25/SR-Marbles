@@ -1,0 +1,146 @@
+[03-07-2026 17:46:04.71] Startup initiated 
+[03-07-2026 17:46:06.12] Environment checks passed 
+[03-07-2026 17:53:20.47] Startup initiated 
+[03-07-2026 17:53:21.98] Environment checks passed 
+[03-07-2026 17:54:07.35] Startup initiated 
+[03-07-2026 17:54:08.84] Environment checks passed 
+[03-07-2026 17:55:18.66] Backend started successfully 
+[03-07-2026 17:55:28.83] Frontend started successfully 
+[03-07-2026 17:55:29.19] Startup completed successfully 
+[03-07-2026 18:01:15.53] Startup initiated 
+[03-07-2026 18:01:16.94] Environment checks passed 
+[03-07-2026 18:01:45.76] Backend started successfully 
+[03-07-2026 18:01:50.21] Frontend started successfully 
+[03-07-2026 18:01:50.40] Startup completed successfully 
+[03-07-2026 18:58:24.97] Startup initiated 
+[03-07-2026 18:58:26.50] Environment checks passed 
+[03-07-2026 18:59:20.79] Backend started successfully 
+[03-07-2026 18:59:30.03] Frontend started successfully 
+[03-07-2026 18:59:30.24] Startup completed successfully 
+[03-07-2026 19:18:29.29] Startup initiated 
+[03-07-2026 19:18:31.07] Environment checks passed 
+[03-07-2026 19:18:31.13] WARN: Port 8000 in use 
+[03-07-2026 19:18:31.15] Startup FAILED 
+[03-07-2026 19:21:32.44] Startup completed successfully 
+[03-07-2026 19:21:42.79] Startup initiated 
+[03-07-2026 19:21:44.38] Environment checks passed 
+[03-07-2026 19:22:17.27] Backend started successfully 
+[03-07-2026 19:22:22.11] Frontend started successfully 
+[03-07-2026 19:22:22.49] Startup completed successfully 
+[03-07-2026 19:27:40.02] Startup initiated 
+[03-07-2026 19:27:41.53] Environment checks passed 
+[03-07-2026 19:28:16.20] Backend started successfully 
+[03-07-2026 19:28:21.04] Frontend started successfully 
+[03-07-2026 19:28:21.33] Startup completed successfully 
+[03-07-2026 19:35:47.54] Startup initiated 
+[03-07-2026 19:35:49.21] Environment checks passed 
+[03-07-2026 19:36:48.07] Backend started successfully 
+[03-07-2026 19:36:53.40] Frontend started successfully 
+[03-07-2026 19:36:53.79] Startup completed successfully 
+[03-07-2026 19:40:33.88] Startup initiated 
+[03-07-2026 19:40:35.53] Environment checks passed 
+[03-07-2026 19:41:10.14] Backend started successfully 
+[03-07-2026 19:41:15.47] Frontend started successfully 
+[03-07-2026 19:41:15.76] Startup completed successfully 
+[03-07-2026 19:44:08.03] Startup initiated 
+[03-07-2026 19:44:09.55] Environment checks passed 
+[03-07-2026 19:44:46.77] Backend started successfully 
+[03-07-2026 19:44:52.05] Frontend started successfully 
+[03-07-2026 19:44:52.35] Startup completed successfully 
+[03-07-2026 19:53:34.91] Startup initiated 
+[03-07-2026 19:53:36.58] Environment checks passed 
+[03-07-2026 19:54:09.24] Backend started successfully 
+[03-07-2026 19:54:14.53] Frontend started successfully 
+[03-07-2026 19:54:14.74] Startup completed successfully 
+[03-07-2026 20:05:01.19] Startup initiated 
+[03-07-2026 20:07:27.31] Startup initiated 
+[03-07-2026 20:07:28.78] Environment checks passed 
+[03-07-2026 20:07:58.28] Backend started successfully 
+[03-07-2026 20:08:03.07] Frontend started successfully 
+[03-07-2026 20:08:03.62] Startup completed successfully 
+[03-07-2026 20:39:25.01] Startup initiated 
+[03-07-2026 20:39:26.35] Environment checks passed 
+[03-07-2026 20:40:18.39] Backend started successfully 
+[03-07-2026 20:40:23.01] Frontend started successfully 
+[03-07-2026 20:40:23.35] Startup completed successfully 
+[03-07-2026 20:51:21.52] Startup initiated 
+[03-07-2026 20:51:22.83] Environment checks passed 
+[03-07-2026 20:51:51.17] Backend started successfully 
+[03-07-2026 20:51:55.75] Frontend started successfully 
+[03-07-2026 20:51:55.94] Startup completed successfully 
+[03-07-2026 20:57:57.41] Startup initiated 
+[03-07-2026 20:57:58.77] Environment checks passed 
+[03-07-2026 20:58:53.15] Backend started successfully 
+[03-07-2026 20:58:58.00] Frontend started successfully 
+[03-07-2026 20:58:58.34] Startup completed successfully 
+[03-07-2026 21:07:42.78] Startup initiated 
+[03-07-2026 21:07:44.18] Environment checks passed 
+[03-07-2026 21:08:39.14] Backend started successfully 
+[03-07-2026 21:08:43.70] Frontend started successfully 
+[03-07-2026 21:08:44.02] Startup completed successfully 
+[03-07-2026 23:01:20.88] Startup initiated 
+[03-07-2026 23:01:22.39] Environment checks passed 
+[03-07-2026 23:01:50.79] Backend started successfully 
+[03-07-2026 23:01:56.17] Frontend started successfully 
+[03-07-2026 23:01:56.45] Startup completed successfully 
+[03-07-2026 23:11:17.27] Startup initiated 
+[03-07-2026 23:11:18.65] Environment checks passed 
+[03-07-2026 23:12:13.09] Backend started successfully 
+[03-07-2026 23:12:17.97] Frontend started successfully 
+[03-07-2026 23:12:18.32] Startup completed successfully 
+[03-07-2026 23:31:05.93] Startup initiated 
+[03-07-2026 23:31:07.36] Environment checks passed 
+[03-07-2026 23:32:02.84] Backend started successfully 
+[03-07-2026 23:32:07.62] Frontend started successfully 
+[03-07-2026 23:32:07.96] Startup completed successfully 
+[04-07-2026  8:27:36.33] Startup initiated 
+[04-07-2026  8:27:37.07] Environment checks passed 
+[04-07-2026  8:28:18.14] Backend started successfully 
+[04-07-2026  8:28:34.00] Frontend started successfully 
+[04-07-2026  8:28:34.54] Startup completed successfully 
+[04-07-2026 16:47:06.08] Startup initiated 
+[04-07-2026 16:47:07.43] Environment checks passed 
+[04-07-2026 16:48:10.53] Backend started successfully 
+[04-07-2026 16:48:22.91] Frontend started successfully 
+[04-07-2026 16:48:23.35] Startup completed successfully 
+[04-07-2026 17:08:47.13] Startup initiated 
+[04-07-2026 17:08:48.55] Environment checks passed 
+[04-07-2026 17:09:52.13] Backend started successfully 
+[04-07-2026 17:10:00.41] Frontend started successfully 
+[04-07-2026 17:10:00.84] Startup completed successfully 
+[04-07-2026 18:06:57.23] Startup initiated 
+[04-07-2026 18:06:58.64] Environment checks passed 
+[04-07-2026 18:07:28.58] Backend started successfully 
+[04-07-2026 18:07:33.70] Frontend started successfully 
+[04-07-2026 18:07:33.93] Startup completed successfully 
+[04-07-2026 18:14:20.09] Startup initiated 
+[04-07-2026 18:14:21.59] Environment checks passed 
+[04-07-2026 18:16:31.94] FAIL: Backend startup timeout 
+[04-07-2026 18:16:31.98] Startup FAILED 
+[04-07-2026 18:46:03.63] Startup initiated 
+[04-07-2026 18:46:05.18] Environment checks passed 
+[04-07-2026 18:48:09.07] FAIL: Backend startup timeout 
+[04-07-2026 18:48:09.10] Startup FAILED 
+[04-07-2026 18:54:29.95] Startup initiated 
+[04-07-2026 18:54:31.33] Environment checks passed 
+[04-07-2026 18:56:35.81] FAIL: Backend startup timeout 
+[04-07-2026 18:56:35.84] Startup FAILED 
+[04-07-2026 19:02:11.82] Startup initiated 
+[04-07-2026 19:02:13.17] Environment checks passed 
+[04-07-2026 19:02:58.49] Backend started successfully 
+[04-07-2026 19:03:03.79] Frontend started successfully 
+[04-07-2026 19:03:04.13] Startup completed successfully 
+[04-07-2026 19:42:58.92] Startup initiated 
+[04-07-2026 19:43:00.37] Environment checks passed 
+[04-07-2026 19:43:19.05] Backend started successfully 
+[04-07-2026 19:43:24.43] Frontend started successfully 
+[04-07-2026 19:43:24.68] Startup completed successfully 
+[15-07-2026 13:59:49.77] Startup initiated 
+[15-07-2026 13:59:50.46] Environment checks passed 
+[15-07-2026 14:01:54.77] FAIL: Backend startup timeout 
+[15-07-2026 14:01:54.79] Startup FAILED 
+[16-07-2026 12:50:11.31] Startup initiated 
+[16-07-2026 12:50:17.79] Environment checks passed 
+[16-07-2026 12:51:57.67] Backend started successfully 
+[16-07-2026 12:53:24.07] Frontend started successfully 
+[16-07-2026 12:53:24.33] Startup completed successfully 
